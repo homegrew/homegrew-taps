@@ -47,24 +47,24 @@ dependencies:
     - mlx-c
 bottle:
     darwin_arm64:
-        url: https://ghcr.io/v2/homebrew/core/ollama/blobs/sha256:212874f7bea58aec849ac3f1b3e1a78f0899794303708fb03570380a87f4d4b5
-        sha256: 212874f7bea58aec849ac3f1b3e1a78f0899794303708fb03570380a87f4d4b5
-        cellar: :any_skip_relocation
+        url: https://ghcr.io/v2/homebrew/core/ollama/blobs/sha256:29f72a4d98857cf23f479989b58132a9b3a3010a8b01713b9be3472f74511a89
+        sha256: 29f72a4d98857cf23f479989b58132a9b3a3010a8b01713b9be3472f74511a89
+        cellar: :any
     darwin_arm64_15:
-        url: https://ghcr.io/v2/homebrew/core/ollama/blobs/sha256:fb31057ff4b39d0fef7953069a235c76ab466b7364e4168364e13b38b88440c7
-        sha256: fb31057ff4b39d0fef7953069a235c76ab466b7364e4168364e13b38b88440c7
-        cellar: :any_skip_relocation
+        url: https://ghcr.io/v2/homebrew/core/ollama/blobs/sha256:bd1adc55fbcdc9af807c4acf10ea8fb1081f1f76aee96692d9691a64e7706828
+        sha256: bd1adc55fbcdc9af807c4acf10ea8fb1081f1f76aee96692d9691a64e7706828
+        cellar: :any
     darwin_arm64_16:
-        url: https://ghcr.io/v2/homebrew/core/ollama/blobs/sha256:212874f7bea58aec849ac3f1b3e1a78f0899794303708fb03570380a87f4d4b5
-        sha256: 212874f7bea58aec849ac3f1b3e1a78f0899794303708fb03570380a87f4d4b5
-        cellar: :any_skip_relocation
+        url: https://ghcr.io/v2/homebrew/core/ollama/blobs/sha256:29f72a4d98857cf23f479989b58132a9b3a3010a8b01713b9be3472f74511a89
+        sha256: 29f72a4d98857cf23f479989b58132a9b3a3010a8b01713b9be3472f74511a89
+        cellar: :any
     linux_amd64:
-        url: https://ghcr.io/v2/homebrew/core/ollama/blobs/sha256:2947583ac47b9015b4f6ec1ce5ca681a6466bb1297073a604c52cbb8dd0c6f17
-        sha256: 2947583ac47b9015b4f6ec1ce5ca681a6466bb1297073a604c52cbb8dd0c6f17
+        url: https://ghcr.io/v2/homebrew/core/ollama/blobs/sha256:2b59b43a86e280e3d31b95063b2c08424cf6605971973ca87cd4f1c84d0eac55
+        sha256: 2b59b43a86e280e3d31b95063b2c08424cf6605971973ca87cd4f1c84d0eac55
         cellar: :any
     linux_arm64:
-        url: https://ghcr.io/v2/homebrew/core/ollama/blobs/sha256:5f6e5193ed680cec92b174a2bfe237adbe8fbb18f0499660c2f9b5f4d5c8356f
-        sha256: 5f6e5193ed680cec92b174a2bfe237adbe8fbb18f0499660c2f9b5f4d5c8356f
+        url: https://ghcr.io/v2/homebrew/core/ollama/blobs/sha256:d999eb15ad5c54ca52bb204cb4b6331b1febb960b6b15352cc2eff0913c740f2
+        sha256: d999eb15ad5c54ca52bb204cb4b6331b1febb960b6b15352cc2eff0913c740f2
         cellar: :any
 source:
     url: https://github.com/ollama/ollama.git
@@ -75,6 +75,8 @@ build_dependencies:
     - ccache
     - cmake
     - go
+    - dlpack
+    - xgrammar
 service:
     run:
         - $HOMEBREW_PREFIX/opt/ollama/bin/ollama
