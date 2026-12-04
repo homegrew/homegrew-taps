@@ -43,26 +43,28 @@ install:
     type: archive
     strip_components: 2
     format: tar.gz
+dependencies:
+    - sqlite
 bottle:
     darwin_arm64:
-        url: https://ghcr.io/v2/homebrew/core/rustpython/blobs/sha256:1c023db1f504419fcf1b784d729f8d223fcd4a3aaf569d563b10d5712887cd6a
-        sha256: 1c023db1f504419fcf1b784d729f8d223fcd4a3aaf569d563b10d5712887cd6a
-        cellar: :any_skip_relocation
+        url: https://ghcr.io/v2/homebrew/core/rustpython/blobs/sha256:d7c23a21ed6d900fce850871007411de6f0b16616d2e4617fd96266b7b276bef
+        sha256: d7c23a21ed6d900fce850871007411de6f0b16616d2e4617fd96266b7b276bef
+        cellar: :any
     darwin_arm64_15:
-        url: https://ghcr.io/v2/homebrew/core/rustpython/blobs/sha256:efc8dd046f37dbef10db87660808e3893792292e04d4f95088f65b53aa10aef8
-        sha256: efc8dd046f37dbef10db87660808e3893792292e04d4f95088f65b53aa10aef8
-        cellar: :any_skip_relocation
+        url: https://ghcr.io/v2/homebrew/core/rustpython/blobs/sha256:2650563342d31ece6064c9483d2cb5600c9531b76f7579e9ab9592c97c17f50c
+        sha256: 2650563342d31ece6064c9483d2cb5600c9531b76f7579e9ab9592c97c17f50c
+        cellar: :any
     darwin_arm64_16:
-        url: https://ghcr.io/v2/homebrew/core/rustpython/blobs/sha256:1c023db1f504419fcf1b784d729f8d223fcd4a3aaf569d563b10d5712887cd6a
-        sha256: 1c023db1f504419fcf1b784d729f8d223fcd4a3aaf569d563b10d5712887cd6a
-        cellar: :any_skip_relocation
+        url: https://ghcr.io/v2/homebrew/core/rustpython/blobs/sha256:d7c23a21ed6d900fce850871007411de6f0b16616d2e4617fd96266b7b276bef
+        sha256: d7c23a21ed6d900fce850871007411de6f0b16616d2e4617fd96266b7b276bef
+        cellar: :any
     linux_amd64:
-        url: https://ghcr.io/v2/homebrew/core/rustpython/blobs/sha256:dbd53494f3e85d61dfd47b0ef14e6ec31858d8ce1e2025a57d36917fe58e6109
-        sha256: dbd53494f3e85d61dfd47b0ef14e6ec31858d8ce1e2025a57d36917fe58e6109
+        url: https://ghcr.io/v2/homebrew/core/rustpython/blobs/sha256:056a0156d032e513535752f5329884da65dd2b4a347205053dca018e462a3f1f
+        sha256: 056a0156d032e513535752f5329884da65dd2b4a347205053dca018e462a3f1f
         cellar: :any
     linux_arm64:
-        url: https://ghcr.io/v2/homebrew/core/rustpython/blobs/sha256:41643e1fddef82f23163068ebe0b5d1adea0161be04838266bc053d90c5b0689
-        sha256: 41643e1fddef82f23163068ebe0b5d1adea0161be04838266bc053d90c5b0689
+        url: https://ghcr.io/v2/homebrew/core/rustpython/blobs/sha256:3c35053b50fa0da6a9cf00645f73679f6da5815b79a21ffd7e062c9eca02f083
+        sha256: 3c35053b50fa0da6a9cf00645f73679f6da5815b79a21ffd7e062c9eca02f083
         cellar: :any
 source:
     url: https://github.com/RustPython/RustPython/archive/refs/tags/0.6.0.tar.gz
@@ -71,4 +73,5 @@ head:
     url: https://github.com/RustPython/RustPython.git
     branch: main
 build_dependencies:
+    - pkgconf
     - rust
