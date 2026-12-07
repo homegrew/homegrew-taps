@@ -55,24 +55,24 @@ dependencies:
     - openssl@4
 bottle:
     darwin_arm64:
-        url: https://ghcr.io/v2/homebrew/core/ejabberd/blobs/sha256:e07909261f40164522b2bf1a94b9cfe41c83e9ebf5e1f59627b3b2eefed90329
-        sha256: e07909261f40164522b2bf1a94b9cfe41c83e9ebf5e1f59627b3b2eefed90329
+        url: https://ghcr.io/v2/homebrew/core/ejabberd/blobs/sha256:f443eaca963223e2bb4a4e2606ef1d6dae495bd8fcbaa1422221f92a0c073af8
+        sha256: f443eaca963223e2bb4a4e2606ef1d6dae495bd8fcbaa1422221f92a0c073af8
         cellar: :any
     darwin_arm64_15:
-        url: https://ghcr.io/v2/homebrew/core/ejabberd/blobs/sha256:7362cc0b5087e94cebe20a4756af5e314603cc663a73b60332d00a57830751d2
-        sha256: 7362cc0b5087e94cebe20a4756af5e314603cc663a73b60332d00a57830751d2
+        url: https://ghcr.io/v2/homebrew/core/ejabberd/blobs/sha256:5e503a2872ac7ba226147af4f6cf59d9ee268715090535f61c5b2d29f8a84b8d
+        sha256: 5e503a2872ac7ba226147af4f6cf59d9ee268715090535f61c5b2d29f8a84b8d
         cellar: :any
     darwin_arm64_16:
-        url: https://ghcr.io/v2/homebrew/core/ejabberd/blobs/sha256:e07909261f40164522b2bf1a94b9cfe41c83e9ebf5e1f59627b3b2eefed90329
-        sha256: e07909261f40164522b2bf1a94b9cfe41c83e9ebf5e1f59627b3b2eefed90329
+        url: https://ghcr.io/v2/homebrew/core/ejabberd/blobs/sha256:f443eaca963223e2bb4a4e2606ef1d6dae495bd8fcbaa1422221f92a0c073af8
+        sha256: f443eaca963223e2bb4a4e2606ef1d6dae495bd8fcbaa1422221f92a0c073af8
         cellar: :any
     linux_amd64:
-        url: https://ghcr.io/v2/homebrew/core/ejabberd/blobs/sha256:0ccb4d1beb39ad5dabd1b932bc7d4514ed8765760238c29fefd64a82ac6aeec3
-        sha256: 0ccb4d1beb39ad5dabd1b932bc7d4514ed8765760238c29fefd64a82ac6aeec3
+        url: https://ghcr.io/v2/homebrew/core/ejabberd/blobs/sha256:753d24b45df736f9e4787bae75aadd9d608f13b14142dc54ac4cd1c5d0aa82c4
+        sha256: 753d24b45df736f9e4787bae75aadd9d608f13b14142dc54ac4cd1c5d0aa82c4
         cellar: :any
     linux_arm64:
-        url: https://ghcr.io/v2/homebrew/core/ejabberd/blobs/sha256:80d5d135529694ca90a6dae948151884fbd7d22dfd93a707ac45690345d2b734
-        sha256: 80d5d135529694ca90a6dae948151884fbd7d22dfd93a707ac45690345d2b734
+        url: https://ghcr.io/v2/homebrew/core/ejabberd/blobs/sha256:18d250117501102ce3024f68afa15db5c2f393d5a6aa430ba9878785846f4f41
+        sha256: 18d250117501102ce3024f68afa15db5c2f393d5a6aa430ba9878785846f4f41
         cellar: :any
 source:
     url: https://github.com/processone/ejabberd/archive/refs/tags/26.09.tar.gz
@@ -83,6 +83,7 @@ head:
 build_dependencies:
     - autoconf
     - automake
+    - rebar3
 service:
     run:
         - $HOMEBREW_PREFIX/opt/ejabberd/sbin/ejabberdctl
