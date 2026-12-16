@@ -46,26 +46,27 @@ install:
 dependencies:
     - glfw
     - libusb
+    - lz4
 bottle:
     darwin_arm64:
-        url: https://ghcr.io/v2/homebrew/core/librealsense/blobs/sha256:f05dcc00148f5cf7a5c9db9684272d71b3691cb47e7608778c73663f7f2749ac
-        sha256: f05dcc00148f5cf7a5c9db9684272d71b3691cb47e7608778c73663f7f2749ac
+        url: https://ghcr.io/v2/homebrew/core/librealsense/blobs/sha256:27402679e911de27899a3643b3a7c96d98a62a31832571423d86303b6af35d4f
+        sha256: 27402679e911de27899a3643b3a7c96d98a62a31832571423d86303b6af35d4f
         cellar: :any
     darwin_arm64_15:
-        url: https://ghcr.io/v2/homebrew/core/librealsense/blobs/sha256:69a3fd8b5f56abb4dda234f842b872a70db9f17ab986e7813a0f68ca0424d630
-        sha256: 69a3fd8b5f56abb4dda234f842b872a70db9f17ab986e7813a0f68ca0424d630
+        url: https://ghcr.io/v2/homebrew/core/librealsense/blobs/sha256:9b63d4c8a4da48c187c02ac0cac498af0892f803cc805aec179683da292c93e3
+        sha256: 9b63d4c8a4da48c187c02ac0cac498af0892f803cc805aec179683da292c93e3
         cellar: :any
     darwin_arm64_16:
-        url: https://ghcr.io/v2/homebrew/core/librealsense/blobs/sha256:f05dcc00148f5cf7a5c9db9684272d71b3691cb47e7608778c73663f7f2749ac
-        sha256: f05dcc00148f5cf7a5c9db9684272d71b3691cb47e7608778c73663f7f2749ac
+        url: https://ghcr.io/v2/homebrew/core/librealsense/blobs/sha256:27402679e911de27899a3643b3a7c96d98a62a31832571423d86303b6af35d4f
+        sha256: 27402679e911de27899a3643b3a7c96d98a62a31832571423d86303b6af35d4f
         cellar: :any
     linux_amd64:
-        url: https://ghcr.io/v2/homebrew/core/librealsense/blobs/sha256:d3497952f29c627365a7e452d14fc6721d0397d0642ea2071c642b436276ec0d
-        sha256: d3497952f29c627365a7e452d14fc6721d0397d0642ea2071c642b436276ec0d
+        url: https://ghcr.io/v2/homebrew/core/librealsense/blobs/sha256:8bde07365aaa099b1241047f3baf40cedaeabd9441b10e7c2d1353decf7cdfe9
+        sha256: 8bde07365aaa099b1241047f3baf40cedaeabd9441b10e7c2d1353decf7cdfe9
         cellar: :any
     linux_arm64:
-        url: https://ghcr.io/v2/homebrew/core/librealsense/blobs/sha256:70fdb9234e65aebfa7ca5307bd38ed51da90ac376c592e8466b33ad46a67d3a8
-        sha256: 70fdb9234e65aebfa7ca5307bd38ed51da90ac376c592e8466b33ad46a67d3a8
+        url: https://ghcr.io/v2/homebrew/core/librealsense/blobs/sha256:f2fcd91c0d0a1c6902421b11762342db70f7c2d16e7ffdf2ea76594991702a7d
+        sha256: f2fcd91c0d0a1c6902421b11762342db70f7c2d16e7ffdf2ea76594991702a7d
         cellar: :any
 source:
     url: https://github.com/realsenseai/librealsense/archive/refs/tags/v2.59.2.tar.gz
@@ -75,4 +76,5 @@ head:
     branch: master
 build_dependencies:
     - cmake
+    - nlohmann-json
     - pkgconf
