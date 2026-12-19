@@ -58,24 +58,24 @@ dependencies:
     - zstd
 bottle:
     darwin_arm64:
-        url: https://ghcr.io/v2/homebrew/core/mariadb/blobs/sha256:8b31e117671db68de7d93ed506b300a137c48e1f39b86f1e2307611fae29ef7b
-        sha256: 8b31e117671db68de7d93ed506b300a137c48e1f39b86f1e2307611fae29ef7b
+        url: https://ghcr.io/v2/homebrew/core/mariadb/blobs/sha256:3815ca54ac42c49f3bd86194ad3f15b44c93d21c74691a7d76ff5f460c7f8185
+        sha256: 3815ca54ac42c49f3bd86194ad3f15b44c93d21c74691a7d76ff5f460c7f8185
         cellar: /opt/homebrew/Cellar
     darwin_arm64_15:
-        url: https://ghcr.io/v2/homebrew/core/mariadb/blobs/sha256:207a32bd1c042a11dfa6eff856d2b7fd0122edd59557517995b89dbe32903a6d
-        sha256: 207a32bd1c042a11dfa6eff856d2b7fd0122edd59557517995b89dbe32903a6d
+        url: https://ghcr.io/v2/homebrew/core/mariadb/blobs/sha256:eba1a9f8c27b432ba3eb8acef835855c9856ee0ad549867265b8dcd91192874a
+        sha256: eba1a9f8c27b432ba3eb8acef835855c9856ee0ad549867265b8dcd91192874a
         cellar: /opt/homebrew/Cellar
     darwin_arm64_16:
-        url: https://ghcr.io/v2/homebrew/core/mariadb/blobs/sha256:8b31e117671db68de7d93ed506b300a137c48e1f39b86f1e2307611fae29ef7b
-        sha256: 8b31e117671db68de7d93ed506b300a137c48e1f39b86f1e2307611fae29ef7b
+        url: https://ghcr.io/v2/homebrew/core/mariadb/blobs/sha256:3815ca54ac42c49f3bd86194ad3f15b44c93d21c74691a7d76ff5f460c7f8185
+        sha256: 3815ca54ac42c49f3bd86194ad3f15b44c93d21c74691a7d76ff5f460c7f8185
         cellar: /opt/homebrew/Cellar
     linux_amd64:
-        url: https://ghcr.io/v2/homebrew/core/mariadb/blobs/sha256:69c28a1193e9491de175de423899f3980d07b82b1f311525461b008b00641a1c
-        sha256: 69c28a1193e9491de175de423899f3980d07b82b1f311525461b008b00641a1c
+        url: https://ghcr.io/v2/homebrew/core/mariadb/blobs/sha256:4f3802219f4e2b8d7cc579731e777bfbf9e8fdf69123fe8b143cc033e11227d6
+        sha256: 4f3802219f4e2b8d7cc579731e777bfbf9e8fdf69123fe8b143cc033e11227d6
         cellar: /home/linuxbrew/.linuxbrew/Cellar
     linux_arm64:
-        url: https://ghcr.io/v2/homebrew/core/mariadb/blobs/sha256:4bce72f2400622a8bea4c5f0cad9fad263b5a39dc9b4b9038ee64bb109073070
-        sha256: 4bce72f2400622a8bea4c5f0cad9fad263b5a39dc9b4b9038ee64bb109073070
+        url: https://ghcr.io/v2/homebrew/core/mariadb/blobs/sha256:fa23327a2f79c2fd412741d20634df412b6e9edcb3a7d6773dba7f9d27dc38a4
+        sha256: fa23327a2f79c2fd412741d20634df412b6e9edcb3a7d6773dba7f9d27dc38a4
         cellar: /home/linuxbrew/.linuxbrew/Cellar
 source:
     url: https://archive.mariadb.org/mariadb-13.1.2/source/mariadb-13.1.2.tar.gz
@@ -89,7 +89,7 @@ build_dependencies:
 service:
     run:
         - $HOMEBREW_PREFIX/opt/mariadb/bin/mariadbd-safe
-        - --datadir=$HOMEBREW_PREFIX/var/mysql
+        - --datadir=$HOMEBREW_PREFIX/var/mariadb
     run_type: immediate
     working_dir: $HOMEBREW_PREFIX/var
     keep_alive: true
