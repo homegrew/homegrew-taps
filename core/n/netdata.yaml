@@ -3,6 +3,7 @@ version: 2.13.1
 description: Diagnose infrastructure problems with metrics, visualizations & alarms
 homepage: https://www.netdata.cloud/
 license: GPL-3.0-or-later
+caveats: The dashboard is not included as it does not meet https://docs.brew.sh/Licence-Guidelines
 url:
     darwin_amd64: https://github.com/netdata/netdata/releases/download/v2.13.1/netdata-v2.13.1.tar.gz
     darwin_amd64_10: https://github.com/netdata/netdata/releases/download/v2.13.1/netdata-v2.13.1.tar.gz
@@ -55,27 +56,28 @@ dependencies:
     - pcre2
     - protobuf
     - snappy
+    - sqlite
     - zstd
 bottle:
     darwin_arm64:
-        url: https://ghcr.io/v2/homebrew/core/netdata/blobs/sha256:91c90dd07c2a8ef8b25a06fdb8a45c3c7135c989fe028250a548c0387e55eb93
-        sha256: 91c90dd07c2a8ef8b25a06fdb8a45c3c7135c989fe028250a548c0387e55eb93
+        url: https://ghcr.io/v2/homebrew/core/netdata/blobs/sha256:3072fdf56f585159716afa123ef2434599cf9a6aa21a353e34b0b7708cde0ad8
+        sha256: 3072fdf56f585159716afa123ef2434599cf9a6aa21a353e34b0b7708cde0ad8
         cellar: /opt/homebrew/Cellar
     darwin_arm64_15:
-        url: https://ghcr.io/v2/homebrew/core/netdata/blobs/sha256:735390f4afd0de4e72af49f2cbc21c2b48e69145cf0956265531b0195287ec21
-        sha256: 735390f4afd0de4e72af49f2cbc21c2b48e69145cf0956265531b0195287ec21
+        url: https://ghcr.io/v2/homebrew/core/netdata/blobs/sha256:73ac340d2d92416489bd25abe8a6c2779ce38d923443926cc466c147f5118f80
+        sha256: 73ac340d2d92416489bd25abe8a6c2779ce38d923443926cc466c147f5118f80
         cellar: /opt/homebrew/Cellar
     darwin_arm64_16:
-        url: https://ghcr.io/v2/homebrew/core/netdata/blobs/sha256:91c90dd07c2a8ef8b25a06fdb8a45c3c7135c989fe028250a548c0387e55eb93
-        sha256: 91c90dd07c2a8ef8b25a06fdb8a45c3c7135c989fe028250a548c0387e55eb93
+        url: https://ghcr.io/v2/homebrew/core/netdata/blobs/sha256:3072fdf56f585159716afa123ef2434599cf9a6aa21a353e34b0b7708cde0ad8
+        sha256: 3072fdf56f585159716afa123ef2434599cf9a6aa21a353e34b0b7708cde0ad8
         cellar: /opt/homebrew/Cellar
     linux_amd64:
-        url: https://ghcr.io/v2/homebrew/core/netdata/blobs/sha256:2e1bfc4bb6f731b23a9e5ada385d1358a1e080771fe02f1c572fd37310ae8feb
-        sha256: 2e1bfc4bb6f731b23a9e5ada385d1358a1e080771fe02f1c572fd37310ae8feb
+        url: https://ghcr.io/v2/homebrew/core/netdata/blobs/sha256:5f169431a4839dd78beb142ec13c2289ddd72b22e9e4f707bdc487b4bb81f5e4
+        sha256: 5f169431a4839dd78beb142ec13c2289ddd72b22e9e4f707bdc487b4bb81f5e4
         cellar: /home/linuxbrew/.linuxbrew/Cellar
     linux_arm64:
-        url: https://ghcr.io/v2/homebrew/core/netdata/blobs/sha256:23d6293c6941710dfdad67270497b0e9f9fad08104e481fd651ed718ff5a7cf6
-        sha256: 23d6293c6941710dfdad67270497b0e9f9fad08104e481fd651ed718ff5a7cf6
+        url: https://ghcr.io/v2/homebrew/core/netdata/blobs/sha256:7d02cc73a97427f63f60adda34d846480a3e79267515f04c6cdba1e1e9677f20
+        sha256: 7d02cc73a97427f63f60adda34d846480a3e79267515f04c6cdba1e1e9677f20
         cellar: /home/linuxbrew/.linuxbrew/Cellar
 source:
     url: https://github.com/netdata/netdata/releases/download/v2.13.1/netdata-v2.13.1.tar.gz
