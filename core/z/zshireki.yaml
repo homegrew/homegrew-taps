@@ -1,0 +1,87 @@
+name: zshireki
+version: 2.2.0
+description: Inline Zsh history search widget replacing Ctrl+R
+homepage: https://zshireki.zthxxx.me
+license: MIT
+caveats: |
+    To enable zshireki in ~/.zshrc, run:
+      zshireki setup
+
+    Or add this line to ~/.zshrc manually:
+      source "$HOMEBREW_PREFIX/opt/zshireki/share/zshireki/zshireki.plugin.zsh"
+
+    If ~/.zshrc still has the zsh-history-enquirer lines
+      autoload -U history_enquire
+      history_enquire
+    they keep working and now load zshireki; `zshireki setup` replaces them.
+
+    Before `brew uninstall zshireki`, run `zshireki uninstall-self` to remove its ~/.zshrc block.
+url:
+    darwin_amd64: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_amd64_10: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_amd64_11: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_amd64_12: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_amd64_13: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_amd64_14: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_amd64_15: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_amd64_16: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_arm64: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_arm64_11: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_arm64_12: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_arm64_13: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_arm64_14: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_arm64_15: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    darwin_arm64_16: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    linux_amd64: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    linux_arm64: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+sha256:
+    darwin_amd64: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_amd64_10: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_amd64_11: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_amd64_12: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_amd64_13: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_amd64_14: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_amd64_15: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_amd64_16: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_arm64: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_arm64_11: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_arm64_12: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_arm64_13: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_arm64_14: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_arm64_15: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    darwin_arm64_16: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    linux_amd64: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+    linux_arm64: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+install:
+    type: archive
+    strip_components: 2
+    format: tar.gz
+bottle:
+    darwin_arm64:
+        url: https://ghcr.io/v2/homebrew/core/zshireki/blobs/sha256:fd052a709e14087eca208ffa1cbd892762952dc21b9930795549a7fc1fb94a0c
+        sha256: fd052a709e14087eca208ffa1cbd892762952dc21b9930795549a7fc1fb94a0c
+        cellar: :any_skip_relocation
+    darwin_arm64_15:
+        url: https://ghcr.io/v2/homebrew/core/zshireki/blobs/sha256:fd052a709e14087eca208ffa1cbd892762952dc21b9930795549a7fc1fb94a0c
+        sha256: fd052a709e14087eca208ffa1cbd892762952dc21b9930795549a7fc1fb94a0c
+        cellar: :any_skip_relocation
+    darwin_arm64_16:
+        url: https://ghcr.io/v2/homebrew/core/zshireki/blobs/sha256:fd052a709e14087eca208ffa1cbd892762952dc21b9930795549a7fc1fb94a0c
+        sha256: fd052a709e14087eca208ffa1cbd892762952dc21b9930795549a7fc1fb94a0c
+        cellar: :any_skip_relocation
+    linux_amd64:
+        url: https://ghcr.io/v2/homebrew/core/zshireki/blobs/sha256:808c4d097b76c325838b2f70cefafa55d81f6a18a2ec6a0c9016955f66c776b6
+        sha256: 808c4d097b76c325838b2f70cefafa55d81f6a18a2ec6a0c9016955f66c776b6
+        cellar: :any_skip_relocation
+    linux_arm64:
+        url: https://ghcr.io/v2/homebrew/core/zshireki/blobs/sha256:7dccc707135a029c7d7ee57c90c106dfc113071f8fcc8aea562d921fdd216255
+        sha256: 7dccc707135a029c7d7ee57c90c106dfc113071f8fcc8aea562d921fdd216255
+        cellar: :any_skip_relocation
+source:
+    url: https://github.com/zthxxx/zshireki/archive/refs/tags/v2.2.0.tar.gz
+    sha256: b8c50427c15fb3a28a1013f759a39d93f0c6e684e7dbbb44c96622deaa07ceb6
+head:
+    url: https://github.com/zthxxx/zshireki.git
+    branch: main
+build_dependencies:
+    - go
