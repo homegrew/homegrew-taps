@@ -45,26 +45,27 @@ install:
     format: tar.gz
 bottle:
     darwin_arm64:
-        url: https://ghcr.io/v2/homebrew/core/scala-cli/blobs/sha256:4589ace887e2c19d4c8139e70c63fe65f3a31001e05b3125af1d703378453794
-        sha256: 4589ace887e2c19d4c8139e70c63fe65f3a31001e05b3125af1d703378453794
+        url: https://ghcr.io/v2/homebrew/core/scala-cli/blobs/sha256:70a4426c5fbf651a3007a1a676600ed32ad8cb9d3ef1f90cb48a242674ca0065
+        sha256: 70a4426c5fbf651a3007a1a676600ed32ad8cb9d3ef1f90cb48a242674ca0065
         cellar: /opt/homebrew/Cellar
     darwin_arm64_15:
-        url: https://ghcr.io/v2/homebrew/core/scala-cli/blobs/sha256:595b512d65d3532d8872c5c1380674408959928eacce79d44bae692aae887efb
-        sha256: 595b512d65d3532d8872c5c1380674408959928eacce79d44bae692aae887efb
+        url: https://ghcr.io/v2/homebrew/core/scala-cli/blobs/sha256:5b89a17f3b2e78970bae4d07556d34354b79db50978aed6410bff5ccc2a1ec65
+        sha256: 5b89a17f3b2e78970bae4d07556d34354b79db50978aed6410bff5ccc2a1ec65
         cellar: /opt/homebrew/Cellar
     darwin_arm64_16:
-        url: https://ghcr.io/v2/homebrew/core/scala-cli/blobs/sha256:4589ace887e2c19d4c8139e70c63fe65f3a31001e05b3125af1d703378453794
-        sha256: 4589ace887e2c19d4c8139e70c63fe65f3a31001e05b3125af1d703378453794
+        url: https://ghcr.io/v2/homebrew/core/scala-cli/blobs/sha256:70a4426c5fbf651a3007a1a676600ed32ad8cb9d3ef1f90cb48a242674ca0065
+        sha256: 70a4426c5fbf651a3007a1a676600ed32ad8cb9d3ef1f90cb48a242674ca0065
         cellar: /opt/homebrew/Cellar
     linux_amd64:
-        url: https://ghcr.io/v2/homebrew/core/scala-cli/blobs/sha256:654b474c77e4c7ccac694ae5d0777f3303690cd843f5e225cbc7332e649e334b
-        sha256: 654b474c77e4c7ccac694ae5d0777f3303690cd843f5e225cbc7332e649e334b
+        url: https://ghcr.io/v2/homebrew/core/scala-cli/blobs/sha256:e18db841d6b4b8bd37adc7df8050f79c1d568e471022b46e6f2953c951ea9dda
+        sha256: e18db841d6b4b8bd37adc7df8050f79c1d568e471022b46e6f2953c951ea9dda
         cellar: :any
     linux_arm64:
-        url: https://ghcr.io/v2/homebrew/core/scala-cli/blobs/sha256:cd881a1f90c41fffcf5c252fa6c8b58af55bebd0932dfd8876d768df912130c8
-        sha256: cd881a1f90c41fffcf5c252fa6c8b58af55bebd0932dfd8876d768df912130c8
+        url: https://ghcr.io/v2/homebrew/core/scala-cli/blobs/sha256:d39f96644ed35a6c0c884cb4bc662f7957020b7e4562b608d586ff7f4b52d94c
+        sha256: d39f96644ed35a6c0c884cb4bc662f7957020b7e4562b608d586ff7f4b52d94c
         cellar: :any
 source:
     url: https://github.com/VirtusLab/scala-cli.git
 build_dependencies:
-    - openjdk@17
+    - graalvm
+    - mill
