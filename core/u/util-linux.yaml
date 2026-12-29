@@ -109,31 +109,35 @@ install:
     strip_components: 2
     format: tar.gz
 dependencies:
+    - libuuid
     - gettext
 keg_only: true
 bottle:
     darwin_arm64:
-        url: https://ghcr.io/v2/homebrew/core/util-linux/blobs/sha256:aba531ed615bc666cee842fbda966f2aa513e9801c73974f758e4a1b15aea602
-        sha256: aba531ed615bc666cee842fbda966f2aa513e9801c73974f758e4a1b15aea602
+        url: https://ghcr.io/v2/homebrew/core/util-linux/blobs/sha256:02a8757b272a5a9e49e26521da8e5598ba63d2a928e6de25cc08fefc241bbf2b
+        sha256: 02a8757b272a5a9e49e26521da8e5598ba63d2a928e6de25cc08fefc241bbf2b
         cellar: /opt/homebrew/Cellar
     darwin_arm64_15:
-        url: https://ghcr.io/v2/homebrew/core/util-linux/blobs/sha256:46746bd46db509001b062ffe3d13b3428e7bf274884afbadd25e44bb400b4025
-        sha256: 46746bd46db509001b062ffe3d13b3428e7bf274884afbadd25e44bb400b4025
+        url: https://ghcr.io/v2/homebrew/core/util-linux/blobs/sha256:1f5effbfa3011b1ef199f551d10c0d2c523f4107537f3d5d86fc83a8d4260c26
+        sha256: 1f5effbfa3011b1ef199f551d10c0d2c523f4107537f3d5d86fc83a8d4260c26
         cellar: /opt/homebrew/Cellar
     darwin_arm64_16:
-        url: https://ghcr.io/v2/homebrew/core/util-linux/blobs/sha256:aba531ed615bc666cee842fbda966f2aa513e9801c73974f758e4a1b15aea602
-        sha256: aba531ed615bc666cee842fbda966f2aa513e9801c73974f758e4a1b15aea602
+        url: https://ghcr.io/v2/homebrew/core/util-linux/blobs/sha256:02a8757b272a5a9e49e26521da8e5598ba63d2a928e6de25cc08fefc241bbf2b
+        sha256: 02a8757b272a5a9e49e26521da8e5598ba63d2a928e6de25cc08fefc241bbf2b
         cellar: /opt/homebrew/Cellar
     linux_amd64:
-        url: https://ghcr.io/v2/homebrew/core/util-linux/blobs/sha256:a2f2f02b1a397f4bbda2832fc1403c55daff00e3c52c6a8c970d0c98fff95139
-        sha256: a2f2f02b1a397f4bbda2832fc1403c55daff00e3c52c6a8c970d0c98fff95139
+        url: https://ghcr.io/v2/homebrew/core/util-linux/blobs/sha256:c6ec74b210921a9d2dccc0ad99b99e2759783cc14f2fdb3efeed384f9cde5d48
+        sha256: c6ec74b210921a9d2dccc0ad99b99e2759783cc14f2fdb3efeed384f9cde5d48
         cellar: /home/linuxbrew/.linuxbrew/Cellar
     linux_arm64:
-        url: https://ghcr.io/v2/homebrew/core/util-linux/blobs/sha256:98d4c3f1afb746272ba0b5b134c5717df6e1796b50103f9072abe34083a7d43d
-        sha256: 98d4c3f1afb746272ba0b5b134c5717df6e1796b50103f9072abe34083a7d43d
+        url: https://ghcr.io/v2/homebrew/core/util-linux/blobs/sha256:b3b99c8e52dcfd0de75d151c8ec320f1b4b851bdd975cb82a775d39d28e10ae7
+        sha256: b3b99c8e52dcfd0de75d151c8ec320f1b4b851bdd975cb82a775d39d28e10ae7
         cellar: /home/linuxbrew/.linuxbrew/Cellar
 source:
     url: https://mirrors.edge.kernel.org/pub/linux/utils/util-linux/v2.42/util-linux-2.42.4.tar.xz
     sha256: fbd62a100ab7bb8746ba0661255c3c48185b1e9021507c624da01fbc696330ec
 build_dependencies:
+    - autoconf
+    - automake
+    - libtool
     - pkgconf

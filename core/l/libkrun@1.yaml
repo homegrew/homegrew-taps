@@ -1,0 +1,80 @@
+name: libkrun@1
+version: 1.19.8
+description: Dynamic library providing KVM-based process isolation capabilities
+homepage: https://github.com/libkrun/libkrun
+license: Apache-2.0
+url:
+    darwin_amd64: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_amd64_10: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_amd64_11: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_amd64_12: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_amd64_13: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_amd64_14: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_amd64_15: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_amd64_16: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_arm64: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_arm64_11: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_arm64_12: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_arm64_13: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_arm64_14: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_arm64_15: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    darwin_arm64_16: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    linux_amd64: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    linux_arm64: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+sha256:
+    darwin_amd64: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_amd64_10: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_amd64_11: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_amd64_12: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_amd64_13: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_amd64_14: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_amd64_15: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_amd64_16: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_arm64: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_arm64_11: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_arm64_12: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_arm64_13: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_arm64_14: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_arm64_15: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    darwin_arm64_16: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    linux_amd64: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+    linux_arm64: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+install:
+    type: archive
+    strip_components: 2
+    format: tar.gz
+dependencies:
+    - libkrunfw@5
+    - libepoxy
+    - molten-vk
+keg_only: true
+bottle:
+    darwin_arm64:
+        url: https://ghcr.io/v2/homebrew/core/libkrun/1/blobs/sha256:e455c2c577b74cd20e1e6ef1143869e515c2dfbf607f4cfcfd3ad6ffb46239ac
+        sha256: e455c2c577b74cd20e1e6ef1143869e515c2dfbf607f4cfcfd3ad6ffb46239ac
+        cellar: :any
+    darwin_arm64_15:
+        url: https://ghcr.io/v2/homebrew/core/libkrun/1/blobs/sha256:37d70c33fbd937868761efae3f9c6237130ff823939bac36c94e5b11303086ba
+        sha256: 37d70c33fbd937868761efae3f9c6237130ff823939bac36c94e5b11303086ba
+        cellar: :any
+    darwin_arm64_16:
+        url: https://ghcr.io/v2/homebrew/core/libkrun/1/blobs/sha256:e455c2c577b74cd20e1e6ef1143869e515c2dfbf607f4cfcfd3ad6ffb46239ac
+        sha256: e455c2c577b74cd20e1e6ef1143869e515c2dfbf607f4cfcfd3ad6ffb46239ac
+        cellar: :any
+    linux_amd64:
+        url: https://ghcr.io/v2/homebrew/core/libkrun/1/blobs/sha256:d12accb7917748a0787ef5440251ddb0ba3f19f7570a5b731738b43806ce3b93
+        sha256: d12accb7917748a0787ef5440251ddb0ba3f19f7570a5b731738b43806ce3b93
+        cellar: :any
+    linux_arm64:
+        url: https://ghcr.io/v2/homebrew/core/libkrun/1/blobs/sha256:fc675858a86516418d98e492c971cb25d3c5ad239eff583cbbfbecd4d9c0a2b4
+        sha256: fc675858a86516418d98e492c971cb25d3c5ad239eff583cbbfbecd4d9c0a2b4
+        cellar: :any
+source:
+    url: https://github.com/containers/libkrun/archive/refs/tags/v1.19.8.tar.gz
+    sha256: 8896c71117462f868f41d26efd157c3270091814eaab3af27ca70c6857a85eb2
+build_dependencies:
+    - rust
+    - zig
+    - meson
+    - ninja
+    - pkgconf

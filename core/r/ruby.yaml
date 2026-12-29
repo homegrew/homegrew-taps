@@ -1,49 +1,51 @@
 name: ruby
-version: 4.0.10
+version: 4.1.0
 description: Powerful, clean, object-oriented scripting language
 homepage: https://www.ruby-lang.org/
 license: Ruby
 caveats: |
-    By default, binaries installed by gem will be placed into:
-      $HOMEBREW_PREFIX/lib/ruby/gems/4.0.0/bin
+    Binaries installed by `gem` are placed in your user gem directory.
+    To add it to your PATH, run:
+      export PATH="$($HOMEBREW_PREFIX/opt/ruby/bin/ruby -e 'print Gem.user_dir')/bin:$PATH"
 
-    You may want to add this to your PATH.
+    Binaries installed by `bundle` are placed by default into:
+      $HOMEBREW_PREFIX/lib/ruby/gems/4.1.0/bin
 url:
-    darwin_amd64: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_amd64_10: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_amd64_11: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_amd64_12: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_amd64_13: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_amd64_14: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_amd64_15: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_amd64_16: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_arm64: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_arm64_11: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_arm64_12: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_arm64_13: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_arm64_14: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_arm64_15: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    darwin_arm64_16: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    linux_amd64: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    linux_arm64: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
+    darwin_amd64: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_amd64_10: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_amd64_11: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_amd64_12: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_amd64_13: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_amd64_14: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_amd64_15: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_amd64_16: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_arm64: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_arm64_11: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_arm64_12: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_arm64_13: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_arm64_14: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_arm64_15: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    darwin_arm64_16: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    linux_amd64: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    linux_arm64: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
 sha256:
-    darwin_amd64: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_amd64_10: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_amd64_11: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_amd64_12: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_amd64_13: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_amd64_14: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_amd64_15: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_amd64_16: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_arm64: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_arm64_11: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_arm64_12: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_arm64_13: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_arm64_14: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_arm64_15: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    darwin_arm64_16: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    linux_amd64: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
-    linux_arm64: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
+    darwin_amd64: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_amd64_10: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_amd64_11: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_amd64_12: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_amd64_13: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_amd64_14: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_amd64_15: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_amd64_16: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_arm64: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_arm64_11: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_arm64_12: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_arm64_13: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_arm64_14: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_arm64_15: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    darwin_arm64_16: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    linux_amd64: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
+    linux_arm64: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
 install:
     type: archive
     strip_components: 2
@@ -53,28 +55,28 @@ dependencies:
     - openssl@4
 bottle:
     darwin_arm64:
-        url: https://ghcr.io/v2/homebrew/core/ruby/blobs/sha256:5325a1d30e750f7a9433f8cf8438ca0f215559fa747f5627db04a28d54ac0d7f
-        sha256: 5325a1d30e750f7a9433f8cf8438ca0f215559fa747f5627db04a28d54ac0d7f
+        url: https://ghcr.io/v2/homebrew/core/ruby/blobs/sha256:a6724bc3e951d9250889bd882f5c883ff51c6fbd6234c00810b47a41d5b858bf
+        sha256: a6724bc3e951d9250889bd882f5c883ff51c6fbd6234c00810b47a41d5b858bf
         cellar: /opt/homebrew/Cellar
     darwin_arm64_15:
-        url: https://ghcr.io/v2/homebrew/core/ruby/blobs/sha256:23646ed1af7f82d7a7ef40a6fcc7985a818ae5e7162797f3ab98e5eb93984b5f
-        sha256: 23646ed1af7f82d7a7ef40a6fcc7985a818ae5e7162797f3ab98e5eb93984b5f
+        url: https://ghcr.io/v2/homebrew/core/ruby/blobs/sha256:12a6534fd5abfdc1c31bec3251b844daa80c548bd47279132f5b7c08eee9075c
+        sha256: 12a6534fd5abfdc1c31bec3251b844daa80c548bd47279132f5b7c08eee9075c
         cellar: /opt/homebrew/Cellar
     darwin_arm64_16:
-        url: https://ghcr.io/v2/homebrew/core/ruby/blobs/sha256:5325a1d30e750f7a9433f8cf8438ca0f215559fa747f5627db04a28d54ac0d7f
-        sha256: 5325a1d30e750f7a9433f8cf8438ca0f215559fa747f5627db04a28d54ac0d7f
+        url: https://ghcr.io/v2/homebrew/core/ruby/blobs/sha256:a6724bc3e951d9250889bd882f5c883ff51c6fbd6234c00810b47a41d5b858bf
+        sha256: a6724bc3e951d9250889bd882f5c883ff51c6fbd6234c00810b47a41d5b858bf
         cellar: /opt/homebrew/Cellar
     linux_amd64:
-        url: https://ghcr.io/v2/homebrew/core/ruby/blobs/sha256:306633a7695cfde6f056425d77e04aace4c8e687419e9f92a1838056da654d18
-        sha256: 306633a7695cfde6f056425d77e04aace4c8e687419e9f92a1838056da654d18
+        url: https://ghcr.io/v2/homebrew/core/ruby/blobs/sha256:4a3e7a19747a501829a9d9eff0c5a8ddd32d0770584e94f160a02a72c1fb2a40
+        sha256: 4a3e7a19747a501829a9d9eff0c5a8ddd32d0770584e94f160a02a72c1fb2a40
         cellar: /home/linuxbrew/.linuxbrew/Cellar
     linux_arm64:
-        url: https://ghcr.io/v2/homebrew/core/ruby/blobs/sha256:cfa86553fb0f91a1f39ef90cd39e23cf0c35e5385feb570f14cd9312f4f407ec
-        sha256: cfa86553fb0f91a1f39ef90cd39e23cf0c35e5385feb570f14cd9312f4f407ec
+        url: https://ghcr.io/v2/homebrew/core/ruby/blobs/sha256:761df0fc12ee912cab97053196c7e00f26d7a579f7925a3ac6625cfa8ec743db
+        sha256: 761df0fc12ee912cab97053196c7e00f26d7a579f7925a3ac6625cfa8ec743db
         cellar: /home/linuxbrew/.linuxbrew/Cellar
 source:
-    url: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
-    sha256: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
+    url: https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz
+    sha256: 26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3
 head:
     url: https://github.com/ruby/ruby.git
     branch: master
