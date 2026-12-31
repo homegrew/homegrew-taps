@@ -5,6 +5,10 @@ homepage: https://www.khronos.org/registry/OpenCL/
 license: Apache-2.0
 caveats: |
     The default vendors directory is $HOMEBREW_PREFIX/etc/OpenCL/vendors
+
+    No OpenCL ICD is provided by this formula, so usage will require either
+    installing a compatible formula (e.g. `pocl`, `mesa`) or creating an ".icd"
+    file in the vendor directory for an externally installed implementation.
 url:
     darwin_amd64: https://github.com/KhronosGroup/OpenCL-ICD-Loader/archive/refs/tags/v2026.12.21.tar.gz
     darwin_amd64_10: https://github.com/KhronosGroup/OpenCL-ICD-Loader/archive/refs/tags/v2026.12.21.tar.gz
@@ -48,25 +52,25 @@ install:
 keg_only: true
 bottle:
     darwin_arm64:
-        url: https://ghcr.io/v2/homebrew/core/opencl-icd-loader/blobs/sha256:6a363a9047e8377bd2ccf20ce652724a68cd843f09440dc584802008f3458edc
-        sha256: 6a363a9047e8377bd2ccf20ce652724a68cd843f09440dc584802008f3458edc
-        cellar: :any
+        url: https://ghcr.io/v2/homebrew/core/opencl-icd-loader/blobs/sha256:5f324dda6a14f98e16f9e14e7f2034ce04ae539e8eb8cdcafd661e22587a6f24
+        sha256: 5f324dda6a14f98e16f9e14e7f2034ce04ae539e8eb8cdcafd661e22587a6f24
+        cellar: /opt/homebrew/Cellar
     darwin_arm64_15:
-        url: https://ghcr.io/v2/homebrew/core/opencl-icd-loader/blobs/sha256:9227043e5f807b2edbe51d5c533b917a5ba3d869c6786af19b65be4892e4af43
-        sha256: 9227043e5f807b2edbe51d5c533b917a5ba3d869c6786af19b65be4892e4af43
-        cellar: :any
+        url: https://ghcr.io/v2/homebrew/core/opencl-icd-loader/blobs/sha256:8958167bd5f9733b8150c4f89532b1be72b51e47da51a787406cc87094447d41
+        sha256: 8958167bd5f9733b8150c4f89532b1be72b51e47da51a787406cc87094447d41
+        cellar: /opt/homebrew/Cellar
     darwin_arm64_16:
-        url: https://ghcr.io/v2/homebrew/core/opencl-icd-loader/blobs/sha256:6a363a9047e8377bd2ccf20ce652724a68cd843f09440dc584802008f3458edc
-        sha256: 6a363a9047e8377bd2ccf20ce652724a68cd843f09440dc584802008f3458edc
-        cellar: :any
+        url: https://ghcr.io/v2/homebrew/core/opencl-icd-loader/blobs/sha256:5f324dda6a14f98e16f9e14e7f2034ce04ae539e8eb8cdcafd661e22587a6f24
+        sha256: 5f324dda6a14f98e16f9e14e7f2034ce04ae539e8eb8cdcafd661e22587a6f24
+        cellar: /opt/homebrew/Cellar
     linux_amd64:
-        url: https://ghcr.io/v2/homebrew/core/opencl-icd-loader/blobs/sha256:e8fe6e9e9d7e261676eb4ef13d5cf55d2a538bb6c4fd12a4f408ef7994dd42b4
-        sha256: e8fe6e9e9d7e261676eb4ef13d5cf55d2a538bb6c4fd12a4f408ef7994dd42b4
-        cellar: :any
+        url: https://ghcr.io/v2/homebrew/core/opencl-icd-loader/blobs/sha256:c407c01175393f77e460261a1e5c4d8b2878d380a23051a6c574853a4c1fd6c9
+        sha256: c407c01175393f77e460261a1e5c4d8b2878d380a23051a6c574853a4c1fd6c9
+        cellar: /home/linuxbrew/.linuxbrew/Cellar
     linux_arm64:
-        url: https://ghcr.io/v2/homebrew/core/opencl-icd-loader/blobs/sha256:67450b46fa912a8bdcba4df44b86e5484b21af9ac4fd61c0d42310d1cc8a184a
-        sha256: 67450b46fa912a8bdcba4df44b86e5484b21af9ac4fd61c0d42310d1cc8a184a
-        cellar: :any
+        url: https://ghcr.io/v2/homebrew/core/opencl-icd-loader/blobs/sha256:a08f30232ba53a9461931a29a4ac5bc5314fb4cbeb10b7dcadd468392048b393
+        sha256: a08f30232ba53a9461931a29a4ac5bc5314fb4cbeb10b7dcadd468392048b393
+        cellar: /home/linuxbrew/.linuxbrew/Cellar
 source:
     url: https://github.com/KhronosGroup/OpenCL-ICD-Loader/archive/refs/tags/v2026.12.21.tar.gz
     sha256: 0fa722b38637df38b38bb7298bdc3b23c24c78adcf7d0db2112f77d1675c84c1

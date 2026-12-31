@@ -2,7 +2,7 @@ name: e2fsprogs
 version: 1.47.4
 description: Utilities for the ext2, ext3, and ext4 file systems
 homepage: https://e2fsprogs.sourceforge.net/
-license: GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.0-only AND BSD-3-Clause AND MIT
+license: GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.0-only AND MIT
 url:
     darwin_amd64: https://downloads.sourceforge.net/project/e2fsprogs/e2fsprogs/v1.47.4/e2fsprogs-1.47.4.tar.gz
     darwin_amd64_10: https://downloads.sourceforge.net/project/e2fsprogs/e2fsprogs/v1.47.4/e2fsprogs-1.47.4.tar.gz
@@ -44,28 +44,30 @@ install:
     strip_components: 2
     format: tar.gz
 dependencies:
+    - libblkid
+    - libuuid
     - gettext
 keg_only: true
 bottle:
     darwin_arm64:
-        url: https://ghcr.io/v2/homebrew/core/e2fsprogs/blobs/sha256:a7548add7ddc424b06b01f88a1e25db99c1e9e3dcf22f40abaf4d91bd3b6402b
-        sha256: a7548add7ddc424b06b01f88a1e25db99c1e9e3dcf22f40abaf4d91bd3b6402b
+        url: https://ghcr.io/v2/homebrew/core/e2fsprogs/blobs/sha256:560e241def6cb6766b929057f0a916e329cc08ba691325f1a5d3c64b3675ea20
+        sha256: 560e241def6cb6766b929057f0a916e329cc08ba691325f1a5d3c64b3675ea20
         cellar: /opt/homebrew/Cellar
     darwin_arm64_15:
-        url: https://ghcr.io/v2/homebrew/core/e2fsprogs/blobs/sha256:63a1a71e83a1d97583508788341c81a872fade277ee948ca2529ccc4df7363ae
-        sha256: 63a1a71e83a1d97583508788341c81a872fade277ee948ca2529ccc4df7363ae
+        url: https://ghcr.io/v2/homebrew/core/e2fsprogs/blobs/sha256:a4b29476c1ffca5a81a19ba12de1d2551dda9857effdcb134fc0a6705e6a99a1
+        sha256: a4b29476c1ffca5a81a19ba12de1d2551dda9857effdcb134fc0a6705e6a99a1
         cellar: /opt/homebrew/Cellar
     darwin_arm64_16:
-        url: https://ghcr.io/v2/homebrew/core/e2fsprogs/blobs/sha256:a7548add7ddc424b06b01f88a1e25db99c1e9e3dcf22f40abaf4d91bd3b6402b
-        sha256: a7548add7ddc424b06b01f88a1e25db99c1e9e3dcf22f40abaf4d91bd3b6402b
+        url: https://ghcr.io/v2/homebrew/core/e2fsprogs/blobs/sha256:560e241def6cb6766b929057f0a916e329cc08ba691325f1a5d3c64b3675ea20
+        sha256: 560e241def6cb6766b929057f0a916e329cc08ba691325f1a5d3c64b3675ea20
         cellar: /opt/homebrew/Cellar
     linux_amd64:
-        url: https://ghcr.io/v2/homebrew/core/e2fsprogs/blobs/sha256:8e119adb80baafd8e693056fd02e59f9bcf4488c41a088e8fae4f12124e6aad3
-        sha256: 8e119adb80baafd8e693056fd02e59f9bcf4488c41a088e8fae4f12124e6aad3
+        url: https://ghcr.io/v2/homebrew/core/e2fsprogs/blobs/sha256:e7c4c169143f7c9ac9e52892868b90a0a559d3b34bcb15157c1663261f2ac067
+        sha256: e7c4c169143f7c9ac9e52892868b90a0a559d3b34bcb15157c1663261f2ac067
         cellar: /home/linuxbrew/.linuxbrew/Cellar
     linux_arm64:
-        url: https://ghcr.io/v2/homebrew/core/e2fsprogs/blobs/sha256:0b1061db7bd6fb60e68435dd55d9b0240b9bbb2faafbdc8e26c85c0492475c74
-        sha256: 0b1061db7bd6fb60e68435dd55d9b0240b9bbb2faafbdc8e26c85c0492475c74
+        url: https://ghcr.io/v2/homebrew/core/e2fsprogs/blobs/sha256:af8dd1d3d11baa177ef6a1930bcbe0e5f29c87323b87d8cc686bc626dce2b61c
+        sha256: af8dd1d3d11baa177ef6a1930bcbe0e5f29c87323b87d8cc686bc626dce2b61c
         cellar: /home/linuxbrew/.linuxbrew/Cellar
 source:
     url: https://downloads.sourceforge.net/project/e2fsprogs/e2fsprogs/v1.47.4/e2fsprogs-1.47.4.tar.gz
